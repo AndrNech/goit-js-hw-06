@@ -1,3 +1,3 @@
-# goit-js-hw-05
+# goit-js-hw-06
 
-JS home work #5
+JS home work #6: "Classes, OOP"
